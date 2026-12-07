@@ -5,8 +5,8 @@ and custom tuning. This description grows one section at a time as each system i
 --------------------
 [orange]Damage & Wear
 [normal]Crashes hurt more, and part of that damage never fully goes away - the harder you drive,
-the more it costs you over the truck's whole life. Routine wear from just driving stays gentle,
-so careful drivers aren't punished for racking up the miles.
+the more it costs you over the truck's whole life. Routine wear from just driving is a real
+running cost too, so a truck needs regular service as the kilometres add up.
 
 What changes:
 - Collisions deal 2x damage to your truck and trailer, and more of that damage transfers
@@ -14,10 +14,11 @@ What changes:
 - Engine and transmission take a larger share of crash damage.
 - Part of crash damage is now permanent and can't be cleared by any repair - reckless driving
   leaves a lasting mark on the truck (vanilla already worked this way; this pack raises it).
-- The cabin and chassis now pick up a small amount of wear just from driving distance -
-  long-haul trucks will need occasional service even without a single crash.
-- Engine and transmission wear slower per km than vanilla, so that part of routine servicing
-  is a bit less frequent.
+- Your truck wears as you drive: about 4% per 10,000 km on the cabin, engine and transmission
+  and 2% on the chassis (vanilla: no cabin/chassis wear, half the engine/transmission wear).
+  Expect a real service bill every few long jobs, even without a single crash.
+- Permanent engine and transmission wear builds 2x faster than vanilla, so a high-mileage truck
+  slowly loses value and, for your hired drivers, needs a total restoration sooner.
 - Wheel wear is unchanged from vanilla.
 - Owned trailers now wear their body and chassis as you drive (about 1% per 1000 km), so owning
   a trailer has a running cost - bigger for an expensive reefer than for a simple curtainsider.
@@ -117,6 +118,9 @@ What changes:
   price when you don't.
 - Keeping fuel topped up at your own garage is less of a blanket discount than vanilla (5%
   instead of 15%) - still worth doing, just not free money.
+- Hired drivers cost more to keep on the road: their maintenance and insurance per km is about
+  1.8x vanilla, which takes roughly a quarter off what each driver nets you. A big fleet still
+  pays, just not without limit.
 - Delivery deadlines are now built around a more realistic average pace (accounting for loading,
   traffic, and rest stops) instead of near-highway-cruising speed - so there's less pressure to
   speed just to make the clock. The easy/medium/hard difficulty thresholds that decide a job's
@@ -127,8 +131,8 @@ What does NOT change:
 - Job base pay and difficulty-tier bonus multipliers - all exactly vanilla. This section is
   entirely about the cost side, not what you earn (job pay itself is addressed in Job Types &
   Skills below).
-- Driver hiring, wages, and AI driver economics - unchanged, a separate topic from your own
-  operating costs.
+- Driver hiring cost, wages, and what drivers earn per job - unchanged; only their running
+  cost goes up.
 - Bank loans - amounts and interest rates are exactly vanilla, so capital to expand is just as
   available as always even though day-to-day mistakes cost more.
 --------------------
@@ -269,6 +273,13 @@ Skills, Cargo Variety, New Truck Prices, Legacy Trucks at Dealers, and Bigger Dr
 systems in this pack so far. More economy systems will be documented here as they're added.
 --------------------
 [green]Changelogs
+
+[orange]v1.5.0
+[normal]- Damage & Wear: your truck now wears much faster just from driving (cabin, chassis, engine,
+  transmission), so regular service is a real cost. Permanent engine/transmission wear is 2x
+  vanilla. Trailer and wheel wear are unchanged.
+- Operating Consequences: hired drivers' maintenance and insurance cost about 1.8x vanilla per km,
+  cutting a driver's net profit by roughly a quarter.
 
 [orange]v1.4.0
 [normal]- Bigger Driver Pool: your company can hire up to 1,000 drivers (the base game stops at 355).

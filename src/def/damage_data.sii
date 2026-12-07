@@ -42,19 +42,22 @@ vehicle_damage_data : .damage_data
 
 	# truck wear per km of drive
 
-	cabin_wear:		2e-7		# DDE: vanilla 0.0 - mileage now puts light wear on the cab
-	chassis_wear:		1e-7		# DDE: vanilla 0.0 - mileage now puts light wear on the frame
-	engine_wear:		4e-8		# DDE: vanilla 2e-6
-	transmission_wear:	3e-7		# DDE: vanilla 2e-6
+	# DDE v1.5.0: routine wear is a real running cost of your own truck (a money sink against
+	# late-game inflation). Applies only to the truck you drive: a save check showed hired
+	# drivers' trucks never take fixable wear (only the permanent rates below reach them).
+	cabin_wear:		4e-6		# DDE: vanilla 0.0 (v1.0-1.4: 2e-7) - 40% per 100,000 km
+	chassis_wear:		2e-6		# DDE: vanilla 0.0 (v1.0-1.4: 1e-7) - 20% per 100,000 km
+	engine_wear:		4e-6		# DDE: 2x vanilla (2e-6) - 40% per 100,000 km
+	transmission_wear:	4e-6		# DDE: 2x vanilla (2e-6) - 40% per 100,000 km
 	wheel_wear:		2e-6		# unchanged from vanilla
 
-	# unfixable (permanent) wear stays at vanilla - routine mileage attrition isn't
-	# "reckless driving", so it shouldn't compound the crash penalties above
+	# DDE v1.5.0: permanent engine/transmission wear 2x vanilla - also the wear that ages hired
+	# drivers' trucks toward a total restoration. Wheels stay vanilla (20% per 10,000 km).
 	cabin_wear_unfixable:		0.0	# mileage wear on cabin stays fully fixable via service
 	chassis_wear_unfixable:		0.0	# mileage wear on chassis stays fully fixable via service
-	engine_wear_unfixable:		2e-7
-	transmission_wear_unfixable:	2e-7
-	wheel_wear_unfixable:		2e-5
+	engine_wear_unfixable:		4e-7	# DDE: 2x vanilla (2e-7)
+	transmission_wear_unfixable:	4e-7	# DDE: 2x vanilla (2e-7)
+	wheel_wear_unfixable:		2e-5	# unchanged from vanilla
 
 	# trailer wear per km of drive
 
@@ -62,7 +65,7 @@ vehicle_damage_data : .damage_data
 	# mechanical wear), paid for by the Cargo Market premium in economy_data.sii. Same rate on
 	# body and chassis so the repair bill follows the trailer's price: an 80k reefer costs ~3x
 	# a 25k curtainsider per km. 1% per 1000 km - a conservative first value, playtest-calibrated.
-	# Far above the truck's cab/chassis rates on purpose: those are maintenance flavor only.
+	# Still above the truck's cab/chassis rates (4e-6 / 2e-6 since v1.5.0).
 	trailer_body_wear:	1e-5
 	trailer_chassis_wear:	1e-5
 	trailer_wheel_wear:	2e-6		# unchanged from vanilla
