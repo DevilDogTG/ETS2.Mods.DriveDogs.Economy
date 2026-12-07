@@ -85,7 +85,9 @@ economy_data : economy.data.storage
 #
 	fuel_cost_per_km: (1.5, 2.0)		# for driver simulation
 	driver_max_cargo_damage: 6.0		# in %, decrease with skill
-	driver_maintenance_cost: (1.8, 3.0) 	# maintenance + insurance, base range in E/km
+	driver_maintenance_cost: (3.2, 5.4) 	# DDE: vanilla (1.8, 3.0), 1.78x - maintenance + insurance, base range in E/km.
+	# A fleet money sink: measured fleet net was ~7.9 E/km (revenue 41.3, wage 29.4, maint 2.5, fuel 1.5);
+	# maint ~2.5 -> ~4.5 E/km cuts it ~25%. Hired drivers' trucks take no fixable wear, so this is the fleet's lever.
 	minimal_driver_salary:	350		# fixed part of driver's pay
 	driver_revenue_coef_per_km: 0.67		# Revenue coefficient used during quick job and drivers jobs.
 	driver_cargo_market_revenue_coef_per_km: 0.70 # Revenue coefficient used during cargo market jobs for drivers.
