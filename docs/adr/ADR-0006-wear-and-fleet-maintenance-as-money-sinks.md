@@ -54,3 +54,15 @@ low-skill driver on cheap routes may net close to nothing.
 **Follow-up:** The -25% assumes wages don't move with maintenance. Read a later save's
 `profit_log_entry` totals to measure the real fleet net per km, and note the repair bill per
 1,000 km on the player's truck. Adjust either lever with a stated reason.
+
+**Update (v1.5.1, 2026-12-09):** The first playtest (game day 231, 798k fleet km) measured
+fleet maintenance at 3.86 €/km, not the predicted ~4.48, so fleet net fell about 17% at baseline
+revenue. Wages stayed at 71% of revenue, so they don't follow maintenance. The player's truck
+wore as set (~1.16x nominal per odometer km on every part). The maintainer then raised every lever:
+`driver_maintenance_cost` to (3.7, 6.3) (1.16x more, aiming at ~4.5 €/km and -25%); fixable
+truck wear 5x (cabin/engine/transmission 2e-5, chassis 1e-5: about 2% per 1,000 km); permanent
+engine/transmission wear 10x (4e-6, 40% per 100,000 km) and new permanent cabin/chassis wear 3e-6
+(30% per 100,000 km). Wheels and trailers unchanged. Permanent wear now drives total restorations
+for the player and for hired drivers' trucks (which take permanent wear at roughly a third of the
+nominal rate per odometer km); the restoration threshold is still unknown, so watch for
+"needs total restoration" mails and idle drivers.

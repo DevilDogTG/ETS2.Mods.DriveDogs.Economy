@@ -14,11 +14,12 @@ What changes:
 - Engine and transmission take a larger share of crash damage.
 - Part of crash damage is now permanent and can't be cleared by any repair - reckless driving
   leaves a lasting mark on the truck (vanilla already worked this way; this pack raises it).
-- Your truck wears as you drive: about 4% per 10,000 km on the cabin, engine and transmission
-  and 2% on the chassis (vanilla: no cabin/chassis wear, half the engine/transmission wear).
-  Expect a real service bill every few long jobs, even without a single crash.
-- Permanent engine and transmission wear builds 2x faster than vanilla, so a high-mileage truck
-  slowly loses value and, for your hired drivers, needs a total restoration sooner.
+- Your truck wears as you drive: about 2% per 1,000 km on the cabin, engine and transmission
+  and 1% on the chassis (vanilla: no cabin/chassis wear, a tenth of the engine/transmission
+  wear). Every long job ends with a real service bill, even without a single crash.
+- Part of that wear is permanent: about 4% per 10,000 km on the engine and transmission and 3%
+  on the cabin and chassis. A high-mileage truck needs a total restoration or a replacement -
+  your own, and your hired drivers' trucks too.
 - Wheel wear is unchanged from vanilla.
 - Owned trailers now wear their body and chassis as you drive (about 1% per 1000 km), so owning
   a trailer has a running cost - bigger for an expensive reefer than for a simple curtainsider.
@@ -119,7 +120,7 @@ What changes:
 - Keeping fuel topped up at your own garage is less of a blanket discount than vanilla (5%
   instead of 15%) - still worth doing, just not free money.
 - Hired drivers cost more to keep on the road: their maintenance and insurance per km is about
-  1.8x vanilla, which takes roughly a quarter off what each driver nets you. A big fleet still
+  2x vanilla, which takes roughly a quarter off what each driver nets you. A big fleet still
   pays, just not without limit.
 - Delivery deadlines are now built around a more realistic average pace (accounting for loading,
   traffic, and rest stops) instead of near-highway-cruising speed - so there's less pressure to
@@ -273,6 +274,13 @@ Skills, Cargo Variety, New Truck Prices, Legacy Trucks at Dealers, and Bigger Dr
 systems in this pack so far. More economy systems will be documented here as they're added.
 --------------------
 [green]Changelogs
+
+[orange]v1.5.1
+[normal]- Damage & Wear: driving wear on your truck is 5x v1.5.0 (about 2% per 1,000 km per part), and
+  permanent wear now builds on the engine, transmission, cabin and chassis (30-40% per 100,000
+  km), so high-mileage trucks need a total restoration.
+- Operating Consequences: hired drivers' maintenance raised again (about 2x vanilla) - v1.5.0
+  took only about 17% off a driver's net profit; the target is about 25%.
 
 [orange]v1.5.0
 [normal]- Damage & Wear: your truck now wears much faster just from driving (cabin, chassis, engine,
