@@ -66,3 +66,7 @@ engine/transmission wear 10x (4e-6, 40% per 100,000 km) and new permanent cabin/
 for the player and for hired drivers' trucks (which take permanent wear at roughly a third of the
 nominal rate per odometer km); the restoration threshold is still unknown, so watch for
 "needs total restoration" mails and idle drivers.
+
+**Update (v1.5.2, 2026-12-10):** After a short v1.5.1 test session the maintainer lowered fixable
+chassis, engine and transmission wear to 5e-6 (0.5% per 1,000 km; engine/transmission 2.5x
+vanilla). Cabin fixable wear (2e-5), all permanent wear and driver maintenance are unchanged.

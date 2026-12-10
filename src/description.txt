@@ -14,9 +14,9 @@ What changes:
 - Engine and transmission take a larger share of crash damage.
 - Part of crash damage is now permanent and can't be cleared by any repair - reckless driving
   leaves a lasting mark on the truck (vanilla already worked this way; this pack raises it).
-- Your truck wears as you drive: about 2% per 1,000 km on the cabin, engine and transmission
-  and 1% on the chassis (vanilla: no cabin/chassis wear, a tenth of the engine/transmission
-  wear). Every long job ends with a real service bill, even without a single crash.
+- Your truck wears as you drive: about 2% per 1,000 km on the cabin and 0.5% on the engine,
+  transmission and chassis (vanilla: no cabin/chassis wear, 0.2% on engine/transmission).
+  Every long job ends with a real service bill, even without a single crash.
 - Part of that wear is permanent: about 4% per 10,000 km on the engine and transmission and 3%
   on the cabin and chassis. A high-mileage truck needs a total restoration or a replacement -
   your own, and your hired drivers' trucks too.
@@ -274,6 +274,10 @@ Skills, Cargo Variety, New Truck Prices, Legacy Trucks at Dealers, and Bigger Dr
 systems in this pack so far. More economy systems will be documented here as they're added.
 --------------------
 [green]Changelogs
+
+[orange]v1.5.2
+[normal]- Damage & Wear: engine, transmission and chassis driving wear lowered to about 0.5% per 1,000
+  km (v1.5.1: 1-2%). Cabin wear and all permanent wear are unchanged.
 
 [orange]v1.5.1
 [normal]- Damage & Wear: driving wear on your truck is 5x v1.5.0 (about 2% per 1,000 km per part), and
