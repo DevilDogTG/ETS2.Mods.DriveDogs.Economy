@@ -45,11 +45,11 @@ vehicle_damage_data : .damage_data
 	# DDE v1.5: routine wear is a real running cost of your own truck (a money sink against
 	# late-game inflation). Applies only to the truck you drive: a save check showed hired
 	# drivers' trucks never take fixable wear (only the permanent rates below reach them).
-	# v1.5.1: 5x v1.5.0 - every 1,000 km is a service bill (~2% per part).
+	# v1.5.2: cabin 2% per 1,000 km; chassis, engine and transmission 0.5% per 1,000 km.
 	cabin_wear:		2e-5		# DDE: vanilla 0.0 - 20% per 10,000 km
-	chassis_wear:		1e-5		# DDE: vanilla 0.0 - 10% per 10,000 km
-	engine_wear:		2e-5		# DDE: 10x vanilla (2e-6) - 20% per 10,000 km
-	transmission_wear:	2e-5		# DDE: 10x vanilla (2e-6) - 20% per 10,000 km
+	chassis_wear:		5e-6		# DDE: vanilla 0.0 - 5% per 10,000 km
+	engine_wear:		5e-6		# DDE: 2.5x vanilla (2e-6) - 5% per 10,000 km
+	transmission_wear:	5e-6		# DDE: 2.5x vanilla (2e-6) - 5% per 10,000 km
 	wheel_wear:		2e-6		# unchanged from vanilla
 
 	# DDE v1.5.1: permanent wear makes a high-mileage truck need a total restoration (or a
@@ -67,7 +67,7 @@ vehicle_damage_data : .damage_data
 	# mechanical wear), paid for by the Cargo Market premium in economy_data.sii. Same rate on
 	# body and chassis so the repair bill follows the trailer's price: an 80k reefer costs ~3x
 	# a 25k curtainsider per km. 1% per 1000 km - a conservative first value, playtest-calibrated.
-	# Since v1.5.1 the truck's own cab/chassis wear (2e-5 / 1e-5) is as high or higher.
+	# Since v1.5.1 the truck's own cab wear (2e-5) is higher; its chassis wear is 5e-6.
 	trailer_body_wear:	1e-5
 	trailer_chassis_wear:	1e-5
 	trailer_wheel_wear:	2e-6		# unchanged from vanilla
