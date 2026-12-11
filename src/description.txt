@@ -276,22 +276,13 @@ systems in this pack so far. More economy systems will be documented here as the
 [green]Changelogs
 
 [orange]v1.5.2
-[normal]- Damage & Wear: engine, transmission and chassis driving wear lowered to about 0.5% per 1,000
-  km (v1.5.1: 1-2%). Cabin wear and all permanent wear are unchanged.
-
-[orange]v1.5.1
-[normal]- Damage & Wear: driving wear on your truck is 5x v1.5.0 (about 2% per 1,000 km per part), and
-  permanent wear now builds on the engine, transmission, cabin and chassis (30-40% per 100,000
-  km), so high-mileage trucks need a total restoration.
-- Operating Consequences: hired drivers' maintenance raised again (about 2x vanilla) - v1.5.0
-  took only about 17% off a driver's net profit; the target is about 25%.
-
-[orange]v1.5.0
-[normal]- Damage & Wear: your truck now wears much faster just from driving (cabin, chassis, engine,
-  transmission), so regular service is a real cost. Permanent engine/transmission wear is 2x
-  vanilla. Trailer and wheel wear are unchanged.
-- Operating Consequences: hired drivers' maintenance and insurance cost about 1.8x vanilla per km,
-  cutting a driver's net profit by roughly a quarter.
+[normal]- Damage & Wear: your truck now wears as you drive - about 2% per 1,000 km on the cabin and 0.5%
+  on the engine, transmission and chassis - so every long job ends with a service bill.
+- Damage & Wear: part of that wear is permanent (about 4% per 10,000 km on the engine and
+  transmission, 3% on the cabin and chassis), so a high-mileage truck needs a total restoration
+  or a replacement - your hired drivers' trucks too. Wheel and trailer wear are unchanged.
+- Operating Consequences: hired drivers' maintenance and insurance cost about 2x vanilla per km,
+  aiming to take about a quarter off each driver's net profit. Wages are unchanged.
 
 [orange]v1.4.0
 [normal]- Bigger Driver Pool: your company can hire up to 1,000 drivers (the base game stops at 355).
